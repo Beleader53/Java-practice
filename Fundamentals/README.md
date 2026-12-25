@@ -1,0 +1,14 @@
+Main.java
+  - Takes a name of student
+  - Take a list of marks
+  - Makes sure the subjects are 5, not more or less
+  - Make sure the marks are between 0 and 100
+  - calculates the average
+  - calculate the grade
+  - identify pass or fail
+  - display name, average, grade and status(PASS/FAIL)
+  - Learned
+     - How to accept input
+     - How loops work
+     - using conditionals
+     - 
